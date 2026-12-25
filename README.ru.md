@@ -1,10 +1,11 @@
+![FrameProof — Oncilla Digital Archive, illustrative cover](docs/brand/cover.jpg)
+
 # FrameProof
 
 **[Открыть приложение онлайн →](https://oncillaa.github.io/apps/frameproof/)** · [Скачать](https://github.com/Oncillaa/frameproof/releases) · [Все 15 без установки](https://github.com/Oncillaa/oncilla-offline-studio/releases/tag/v1.1.0)
 
 [English README](README.md) · [Лицензия MIT](LICENSE)
 
-![FrameProof — локальный редактор скриншотов](assets/cover.svg)
 
 Локальный редактор скриншотов перед публикацией. Добавь стрелки, рамки и подписи. Закрой чувствительные пиксели сплошными непрозрачными прямоугольниками и сохрани итоговый PNG без исходных слоёв и копирования исходных метаданных.
 

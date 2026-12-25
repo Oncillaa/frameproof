@@ -1,10 +1,11 @@
+![FrameProof — Oncilla Digital Archive, illustrative cover](docs/brand/cover.jpg)
+
 # FrameProof
 
 **[Open the app online →](https://oncillaa.github.io/apps/frameproof/)** · [Downloads](https://github.com/Oncillaa/frameproof/releases) · [All 15 portable tools](https://github.com/Oncillaa/oncilla-offline-studio/releases/tag/v1.1.0)
 
 [Русский README](README.ru.md) · [MIT license](LICENSE)
 
-![FrameProof — Publish what you mean](assets/cover.svg)
 
 **A local screenshot finishing desk.** Draw arrows, frames and labels, or cover pixels with solid, fully opaque rectangles. Export a newly rendered PNG at the original decoded dimensions, without copying original metadata or retaining hidden layers.
 
