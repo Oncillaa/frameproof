@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="420" viewBox="0 0 1280 420" role="img" aria-labelledby="name description">
+  <title id="name">FrameProof by Oncilla Lab</title>
+  <desc id="description">Graphite and blue banner with a fictional release panel, annotation arrow and solid opaque cover.</desc>
+  <defs><pattern id="grid" width="26" height="26" patternUnits="userSpaceOnUse"><path d="M26 0H0V26" stroke="#1b2c43" stroke-width="1" fill="none"/></pattern></defs>
+  <rect width="1280" height="420" rx="14" fill="#0e121b"/>
+  <rect x="1" y="1" width="1278" height="418" rx="14" stroke="#30455f" stroke-width="2" fill="none"/>
+  <path d="M686 1H1263Q1279 1 1279 17V403Q1279 419 1263 419H615Z" fill="url(#grid)"/>
+  <path d="M686 1 615 419" stroke="#344b66"/>
+  <g transform="translate(60 63)">
+    <rect width="50" height="50" rx="8" fill="#192739" stroke="#668cb9"/>
+    <path d="M10 19V10h9m12 0h9v9m0 12v9h-9m-12 0h-9v-9" stroke="#b3d2f3" stroke-width="2" fill="none"/>
+    <path d="M14 21h22v9H14z" fill="#87b2e8"/>
+  </g>
+  <text x="128" y="81" font-family="monospace" font-size="16" letter-spacing="3" fill="#c6d9f2">ONCILLA LAB / 03</text>
+  <text x="128" y="106" font-family="monospace" font-size="12" letter-spacing="2" fill="#849dbb">LOCAL SCREENSHOT TOOLS</text>
+  <text x="60" y="202" fill="#edf5fd" font-family="system-ui,sans-serif" font-weight="800" font-size="68" letter-spacing="-3">FrameProof</text>
+  <text x="60" y="271" fill="#a4caf8" font-family="system-ui,sans-serif" font-weight="800" font-size="48" letter-spacing="-2.4">Publish what you mean.</text>
+  <path d="M62 348H538" stroke="#3b5572"/>
+  <text x="62" y="373" fill="#a0b7d2" font-family="monospace" font-size="14" letter-spacing="2">ANNOTATE / COVER / FLATTEN</text>
+  <g transform="translate(707 78)">
+    <rect width="509" height="266" rx="9" fill="#142237" stroke="#577496"/>
+    <path d="M0 39h509" stroke="#425c7a"/>
+    <circle cx="18" cy="19" r="3" fill="#728da9"/><circle cx="29" cy="19" r="3" fill="#8bb1df"/><circle cx="40" cy="19" r="3" fill="#53708e"/>
+    <text x="55" y="24" font-family="monospace" font-size="12" fill="#b9cde5">ONYX / SAMPLE RELEASE</text>
+    <text x="20" y="76" font-family="system-ui,sans-serif" font-weight="700" font-size="21" fill="#edf4fd">Ready for review.</text>
+    <rect x="20" y="97" width="224" height="102" rx="5" fill="#20354b" stroke="#476784"/>
+    <text x="32" y="118" fill="#9bb6d5" font-family="monospace" font-size="10">BUILD RESULT</text>
+    <path d="M34 134h7v7h-7z" fill="#8abdf1"/>
+    <text x="48" y="142" fill="#e1efff" font-family="system-ui,sans-serif" font-size="19" font-weight="700">Build passed</text>
+    <rect x="28" y="128" width="176" height="29" fill="none" stroke="#65aaf4" stroke-width="3"/>
+    <rect x="32" y="176" width="197" height="5" fill="#83b4df"/>
+    <rect x="260" y="97" width="229" height="102" rx="5" fill="#20354b" stroke="#476784"/>
+    <text x="273" y="118" fill="#9bb6d5" font-family="monospace" font-size="10">DRAFT IDENTIFIER</text>
+    <rect x="273" y="131" width="203" height="27" rx="3" fill="#405671"/>
+    <rect x="282" y="135" width="172" height="19" fill="#11151c"/>
+    <path d="M216 218 175 154" stroke="#e9be73" stroke-width="4"/><path d="m174 154 1 16 12-8z" fill="#e9be73"/>
+    <rect x="213" y="213" width="124" height="27" rx="2" fill="#111b2c" stroke="#527b9f"/>
+    <text x="223" y="230" fill="#e0efff" font-family="system-ui,sans-serif" font-size="12" font-weight="700">Verified preview</text>
+  </g>
+  <text x="711" y="373" font-family="monospace" font-size="12" letter-spacing="1.5" fill="#9bb8d7">SOLID PIXEL COVER / FLATTENED PNG</text>
+</svg>
