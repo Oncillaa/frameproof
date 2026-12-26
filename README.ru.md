@@ -1,4 +1,4 @@
-![FrameProof — Oncilla Digital Archive, illustrative cover](docs/brand/cover.jpg)
+![FrameProof · ONCILLA Night Lab](docs/brand/cover.jpg)
 
 # FrameProof
 
